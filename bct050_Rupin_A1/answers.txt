@@ -1,0 +1,3 @@
+1. I used `article` for each project because each card represents a self-contained piece of content that makes sense on its own.
+2. A CSS rule might not work because the selector is misspelled/doesn't match the HTML, or because another rule with higher specificity, such as an inline one, overrides it.
+3. `box-sizing: border-box` makes an element's specified width and height include its padding and border instead of adding them on top.

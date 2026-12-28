@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  background: #fef2f2;
+  color: #2b1d1d;
+}
+
+header {
+  background: #7f1d1d;
+  color: #fff;
+  padding: 18px 30px;
+}
+
+h1 {
+  color: #fca5a5;
+  margin: 0 0 10px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #fca5a5;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.profile-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 8px;
+  border: 2px solid #7f1d1d;
+  object-fit: cover;
+}
+
+.interests-list {
+  padding-left: 20px;
+}
+
+/* Wrapping Flexbox row for project cards */
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.project-card {
+  flex: 1 1 260px;
+  margin-bottom: 0;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: #7f1d1d;
+}
+
+.meta {
+  color: #991b1b;
+  font-size: 14px;
+  margin-top: -6px;
+}
+
+fieldset {
+  background: #fff;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+legend {
+  font-weight: bold;
+  color: #7f1d1d;
+  padding: 0 6px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #fca5a5;
+  border-radius: 4px;
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #7f1d1d;
+}
+
+button {
+  margin-top: 14px;
+  padding: 10px 20px;
+  background: #7f1d1d;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #ef4444;
+}
+
+footer {
+  text-align: center;
+  color: #991b1b;
+  padding: 20px;
+}
