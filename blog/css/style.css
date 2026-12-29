@@ -141,3 +141,14 @@ button {
   border-radius: 4px;
   cursor: pointer;
 }
+
+.error {
+  background: #fdecea;
+  color: #b71c1c;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.success {
+  background-color: #d0f1d2;
+}
